@@ -260,6 +260,7 @@
 - **[vestigium](https://github.com/parthwagh9999/vestigium)** - Enterprise-grade, open-source OSINT investigation platform with visual link-analysis
   - Created by [parthwagh9999](https://github.com/parthwagh9999) on 2026-08-16
   - Last updated on 2026-08-16. (Stars: 0)
+- **[UserSearch.com](https://usersearch.com/)** - Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid.
 
 ### Geolocation Tools
 
